@@ -1,5 +1,6 @@
-# Jamesium Industries Minecraft Mod
+![Jamesium Industries](./assets/jamesium-industries.png "Jamesium Industries")
 
+# Jamesium Industries Minecraft Mod
 Welcome to the Jamesium Industries Minecraft Tutorial Mod Wiki!
 
 ---
